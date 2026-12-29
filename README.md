@@ -1,11 +1,6 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="De la Optometría al Desarrollo Full Stack" width="100%" />
+  <img src="assets/banner-calido.jpg" alt="De la Optometría al Desarrollo Full Stack" width="100%" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/carmen-oscuro.gif" />
-  <img align="right" width="320" src="assets/carmen-claro.gif" alt="Ilustración de Carmen programando en su portátil" />
-</picture>
 
 # Carmen Delgado Merlo
 
@@ -18,17 +13,15 @@
 - 🌱 Ahora mismo aprendiendo **CSS**.
 - 💡 De la optometría me traigo la precisión, la atención al detalle y el trato con las personas.
 
-<br clear="right" />
-
 ### 🛠️ Tecnologías
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+[![HTML5](https://img.shields.io/badge/HTML5-69140E?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-A44200?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/es/docs/Web/CSS)
+[![Python](https://img.shields.io/badge/Python-69140E?style=for-the-badge&logo=python&logoColor=white)](https://docs.python.org/es/3/)
+[![SQL](https://img.shields.io/badge/SQL-A44200?style=for-the-badge&logo=databricks&logoColor=white)](https://dev.mysql.com/doc/)
+[![Git](https://img.shields.io/badge/Git-69140E?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/book/es/v2)
+[![GitHub](https://img.shields.io/badge/GitHub-A44200?style=for-the-badge&logo=github&logoColor=white)](https://docs.github.com/es)
+[![VS Code](https://img.shields.io/badge/VS%20Code-69140E?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/docs)
 
 ### 🚀 Proyectos
 
@@ -39,4 +32,11 @@
 
 ### 📫 Contacto
 
-[![Email](https://img.shields.io/badge/carmendelgadomerlo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carmendelgadomerlo@gmail.com)
+[![Email](https://img.shields.io/badge/carmendelgadomerlo%40gmail.com-A44200?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carmendelgadomerlo@gmail.com)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/carmen-calido-oscuro.gif" />
+    <img width="520" src="assets/carmen-calido-claro.gif" alt="Ilustración de Carmen programando en su portátil" />
+  </picture>
+</p>
